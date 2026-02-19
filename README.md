@@ -32,13 +32,6 @@ Currently, I am actively seeking **Data Science / AI internship opportunities** 
 - Expanding my Data Science portfolio with end-to-end projects.
 - Participating in the Google AI & Technology Academy and National Technology Academy.
 
-
-### 👯 Communities & Activities
-- ♟️ Member of the Chess Club
-- ⚡ IEEE Student Club Member
-
-### 📫 How to reach me
-- LinkedIn:  https://www.linkedin.com/in/adnan-sag/
 ---
 
 
